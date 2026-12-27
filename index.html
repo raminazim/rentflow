@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="claude:search" content="Rentflow is a prototype app for small Ontario landlords. Track rent, tenants, repair requests, Toronto deadlines, rent increase dates and rental expenses for tax time. It has a landlord view and a tenant view, with example data.">
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <title>Rentflow</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-20 35 450 450' fill='none' stroke='%231c1b19' stroke-width='30' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M70 110V470M70 205L205 50L340 200M120 470V250H340M120 360H255'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <header id="top">
+      <button class="logo" data-act="home">
+        <svg class="mark" viewBox="55 35 300 450" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M70 110V470"/>
+          <path d="M70 205L205 50L340 200"/>
+          <path d="M120 470V250H340"/>
+          <path d="M120 360H255"/>
+        </svg>
+        <span>Rentflow</span>
+      </button>
+      <button data-act="home">Switch view</button>
+    </header>
+
+    <section id="landing">
+      <svg class="mark big" viewBox="55 35 300 450" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="30" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M70 110V470"/>
+        <path d="M70 205L205 50L340 200"/>
+        <path d="M120 470V250H340"/>
+        <path d="M120 360H255"/>
+      </svg>
+      <h1>Rentflow</h1>
+      <p>Rent, repairs and deadlines in one place for small Ontario landlords and their tenants.</p>
+      <div id="choose"></div>
+    </section>
+
+    <div id="note"></div>
+    <div class="shell" id="shell">
+      <nav id="nav" aria-label="Sections"></nav>
+      <main id="main"></main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
